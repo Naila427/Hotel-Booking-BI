@@ -1,0 +1,219 @@
+
+/* Pengaturan warna utama */
+:root {
+    --burgundy: #542536;
+    --wine: #873D50;
+    --gold: #C49A53;
+    --beige: #F4E9D8;
+    --ivory: #FFFCF6;
+    --dark: #332B2B;
+}
+
+/* Tampilan dasar */
+body {
+    background-color: var(--beige);
+    color: var(--dark);
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+}
+
+/* Sidebar */
+.sidebar {
+    background-color: var(--burgundy);
+    color: var(--ivory);
+    min-height: 100vh;
+    padding: 30px 20px;
+}
+
+.brand {
+    font-weight: 700;
+    letter-spacing: 1px;
+    font-size: 20px;
+}
+
+.subtitle {
+    color: #DCC9B9;
+    font-size: 12px;
+}
+
+.sidebar hr {
+    border-color: var(--gold);
+    margin: 25px 0;
+}
+
+.nav-link {
+    color: #E9DCD5;
+    padding: 12px 15px;
+    margin-bottom: 8px;
+    border-radius: 8px;
+    text-decoration: none;
+    display: block;
+    transition: 0.3s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    background-color: var(--wine);
+    color: var(--ivory);
+    border-left: 4px solid var(--gold);
+}
+
+/* Konten utama */
+.main-content {
+    padding: 35px;
+}
+
+.top-header {
+    background-color: var(--ivory);
+    padding: 25px 30px;
+    border-radius: 12px;
+    border-bottom: 3px solid var(--gold);
+}
+
+.top-header h2 {
+    color: var(--burgundy);
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.top-header p {
+    color: #827575;
+    margin: 0;
+}
+
+/* Kartu KPI */
+.kpi-card {
+    background-color: var(--ivory);
+    padding: 25px;
+    border-radius: 12px;
+    border-top: 4px solid var(--gold);
+    box-shadow: 0 3px 12px rgba(84, 37, 54, 0.06);
+    height: 100%;
+}
+
+.kpi-card p {
+    color: #827575;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.kpi-card h3 {
+    color: var(--burgundy);
+    font-size: 27px;
+    font-weight: 700;
+    margin: 0;
+}
+
+/* Kartu konten */
+.content-card {
+    background-color: var(--ivory);
+    padding: 28px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(84, 37, 54, 0.06);
+}
+
+.content-card h5 {
+    color: var(--burgundy);
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.content-card p {
+    line-height: 1.8;
+    color: #6F6262;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    color: #827575;
+    font-size: 12px;
+    margin-top: 40px;
+    padding: 15px;
+}
+
+/* Tampilan responsif */
+@media (max-width: 768px) {
+    .sidebar {
+        min-height: auto;
+    }
+
+    .main-content {
+        padding: 20px;
+    }
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+#dashboard-overview,
+#booking-analysis,
+#cancellation-analysis,
+#customer-analysis,
+#model-performance,
+#feature-importance,
+#prediction {
+    scroll-margin-top: 25px;
+}
+
+.sidebar .nav-link {
+    transition: all 0.3s ease;
+}
+
+.sidebar .nav-link:hover {
+    background-color: rgba(196, 154, 83, 0.15);
+    border-radius: 6px;
+}
+
+
+/* =================================
+   FIXED SIDEBAR
+================================= */
+
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 16.666667%;
+    height: 100vh;
+    overflow-y: auto;
+    overflow-x: hidden;
+    z-index: 1000;
+}
+
+/* Konten dashboard */
+.main-content {
+    margin-left: 16.666667%;
+    width: 83.333333%;
+}
+
+/* Scroll halus */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Jarak ketika menuju bagian tertentu */
+#dashboard-overview,
+#booking-analysis,
+#cancellation-analysis,
+#customer-analysis,
+#model-performance,
+#feature-importance,
+#prediction {
+    scroll-margin-top: 25px;
+}
+
+/* Tampilan layar kecil */
+@media (max-width: 767px) {
+    .sidebar {
+        position: relative;
+        width: 100%;
+        height: auto;
+    }
+
+    .main-content {
+        margin-left: 0;
+        width: 100%;
+    }
+}
